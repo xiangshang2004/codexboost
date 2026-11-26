@@ -1,6 +1,9 @@
 ---
 name: codexboost
 description: "Use during long or autonomous runs (goal mode, heartbeats, multi-attempt pipelines) and whenever results look wrong. Triggers: a step fails or WAITs the same way twice; a fix starts adding gates/proofs/diagnostics instead of moving the user's real outcome; a run 'succeeds' but the result is implausible (all-zero output, 0 detected, 0%/100% coverage, gold mismatch); a failure has sat as UNKNOWN for more than a day; you are about to rerun 'with more logging'. Keeps you on the user's outcome, removes self-imposed blockers, and drives hypothesis-led root-cause debugging."
+license: MIT
+metadata:
+  author: xiangshang2004
 ---
 
 # codexboost

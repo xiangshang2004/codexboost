@@ -17,7 +17,13 @@ The central question is: **did the observable result move, or did we only produc
 
 ## Install
 
-Clone into the user-level skills directory described in the [official Codex documentation](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills):
+Install directly via [`skills.sh`](https://skills.sh):
+
+```sh
+npx skills add xiangshang2004/codexboost
+```
+
+Or clone manually into the user-level skills directory described in the [official Codex documentation](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills):
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
